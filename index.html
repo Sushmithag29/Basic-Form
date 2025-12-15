@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/DAY10(form)/styles.css">
+</head>
+<body>
+    <h2 class="heading">Course Registration form</h2>
+    <form>
+        
+        <fieldset>
+            <legend>Personal details</legend>
+        <table>
+            <tr>
+                <td><label for="fname">Firstname</label></td>
+                <td><input type="text" placeholder="Akash"id="fname" name="fname" ><p class="para">Enter your name</p></td>
+                
+            </tr>
+            <tr>
+                <td><label for="sname">Surname</label></td>
+                <td><input type="text" placeholder="Kolekar" id="sname" name="sname">
+                <p>Enter your lastname</p></td>
+            </tr>
+            <tr>
+                <td> <label for="mob">Mobile Number</label></td>
+                <td> <input type="tel"placeholder="7488387479" id="mob"name="mobi"></td>
+            </tr>
+            <tr>
+                <td> <label for="email">Email</label></td>
+                <td> <input type="email" placeholder="sbc@gmail.com" id="email" name="email">
+                <p>Enter your email</p>
+                <img class="valid" src="/DAY10(form)/checked.png" alt="" >
+                <img class="invalid"src="/DAY10(form)/multiply.png" alt=""></td>
+            </tr>
+            <tr>
+                <td> <label for="pwd">Password</label></td>
+                <td> <input type="password" id="pwd" name="password" placeholder="min 8 characters"><br></td>
+            </tr>
+            <tr>
+                <td> <label for="cpwd">Conform password</label></td>
+                <td> <input type="password" id="cpwd" name="cpass" placeholder="Retype password"><br></td>
+            </tr>
+            <tr>
+                <td><label for="date">DOB</label></td>
+                <td><input type="date" id="date" name="date"><br></td>
+            </tr>
+            <tr>
+                <td><label for="gen">Gender</label></td>
+                <td><input type="radio"id="gen" name="gender"><label>Male</label>
+                    <input type="radio" id="gen" name="gender"><label>Female</label>
+                    <input type="radio"id="gen" name="gender"><label>Others</label></td>
+            </tr>
+            <tr>
+                <td><label for="cou">Select Country</label></td>
+                <td><select>
+            <option value="select one"id="cou" name="cou">SELECT ONE</option>
+            <option value="india"id="cou" name="cou">INDIA</option>
+            <option value="usa"id="cou" name="cou">USA</option>
+            <option value="Germany"id="cou" name="cou">SWITERLAND</option>
+        </select></td>
+            </tr>
+            <tr>
+                <td><label for="pic">Upload picture</label></td>
+                <td> <input type="file" id="pic" name="picture"><br></td>
+            </tr>
+            <tr><td><input type="Reset"></td></tr>
+        </table>
+        </fieldset>
+
+        <fieldset>
+            <legend >Course details</legend>
+            <h2>Course details</h2>
+        <label for="cou">Select course</label><br>
+        <select>
+            <option value=""id="cou" name="course">Select one</option>
+            <option value=""id="cou" name="course">Java full stack</option>
+            <option value=""id="cou" name="course">Python full stack</option>
+            <option value=""id="cou" name="course">Data science</option>
+            <option value=""id="cou" name="course">Devops</option>
+        </select><br>
+        <label for="del">Delivery mode</label>
+         <input type="checkbox"id="del" name="class"><label>Offline</label>
+         <input type="checkbox"id="del" name="class"><label>Online</label><br>
+         <label>Comments</label><br>
+         <textarea name="" id="" rows="4" cols="20"></textarea><br>
+
+         <input type="submit">
+        </fieldset>
+ </form>
+</body>
+</html>
